@@ -136,4 +136,12 @@ Additional Google Scholar Records
 
 Some additional records, including Tourism Praxis entries and alternative indexing records, require bibliographic verification before being listed separately.
 
+## Academic Publications
+
+For my complete academic publication portfolio, including research articles and book chapters, please visit:
+
+[📚 View Complete Publication List](https://github.com/vipantanti-alt/himalayan-sustainable-tourism-research/blob/main/publications.md)
+
+[Google Scholar Profile](https://scholar.google.com/citations?user=Szzbu3MAAAAJ&hl=en)
+
 
